@@ -4,4 +4,3 @@
 
 * 🎓 I am currently a student at the University of Science and Technology of China.
 * 🔭 My research interests focus on LLM, Agent.
-* 📫 How to reach me: [yizou1111@gmail.com](mailto:yizou1111@gmail.com)
